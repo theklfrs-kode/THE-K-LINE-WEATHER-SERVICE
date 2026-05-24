@@ -1,0 +1,9 @@
+{
+  "name": "THE K-LINE WEATHER SERVICE",
+  "short_name": "K-WEATHER",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#120b08",
+  "theme_color": "#ff5a00",
+  "icons": []
+}
